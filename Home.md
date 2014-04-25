@@ -1,4 +1,4 @@
-# Computer Games: Context Project Group 8
+# Context Project: Computer Games - Group 8
 The project is an interactive competitive computer game focussing on entertaining a group of people waiting together in a certain context.
 
 ## Team Members
