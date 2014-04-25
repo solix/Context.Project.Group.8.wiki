@@ -22,8 +22,8 @@ The project follows the Scrum methodology with one-week iterations, called _Spri
 
 ## Definition of done
 A project task is done if the following holds for the task:
-1. Implemented (the code has been written)
-2. Unit tested (JUnit test cases)
-3. Integrated
-4. Integration tested
-5. Documented (the change has been documented)
+* Implemented (the code has been written)
+* Unit tested (JUnit test cases)
+* Integrated
+* Integration tested
+* Documented (the change has been documented)
