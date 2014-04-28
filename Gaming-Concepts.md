@@ -13,3 +13,6 @@ Everyone starts on an airplane. Things go wrong and they all have to work togeth
 
 ### Taxi Trouble
 1 player is the driver of the taxi cab and the other player is the navigator. The driver can only see the road in front of him while the navigator can see the map. The navigator has to give the driver directions to potential customers. Each team (consisting of a driver and a navigator) is competing against each other to try and bring the most customers to their destination.
+
+##Chosen Gaming Concept
+* Taxi Trouble
