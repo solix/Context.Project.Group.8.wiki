@@ -5,7 +5,7 @@
 
 ##Summary  
 ### Circle Siege
-Each player has their own castle. They can each invest their gold in upgrades and ultimately try to defeat their oppenents.
+Each player has their own castle. They can each invest their gold in upgrades and ultimately try to defeat their opponents.
 
 ### Sabotage
 Everyone starts on an airplane. Things go wrong and they all have to work together to find solutions to the problems and at the same time there are spies who have to do everything to prevent the other players from succeeding.
