@@ -4,10 +4,10 @@ The project is an interactive competitive computer game focussing on entertainin
 ## Team Members
 | ![Joost van Oorschot](http://i.imgur.com/4XTTEes.jpg)  	| ![Thijs Brands](http://i.imgur.com/Y8E9wAo.jpg)  	| ![Soheil Jahanshahi](http://i.imgur.com/ZljfZ0L.jpg)  	|
 |:--------:	|:--------:	|:---:	|
-| Joost van Oorschot, <br>jjevanoorschot@gmail.com 	| Thijs Brands, <br>theis@live.nl 	| Soheil Jahanshahi, <br>soheil.jahanshahi@gmail.com  	|
+| Joost van Oorschot, <br>Lead Artist/QA Tester <br>jjevanoorschot@gmail.com 	| Thijs Brands, <br>Lead Designer <br>theis@live.nl 	| Soheil Jahanshahi, <br>SFX/Audio Designer <br>soheil.jahanshahi@gmail.com  	|
 ||||
 | ![Aidan Maurichio](http://i.imgur.com/l1JMPiU.jpg)  	        | ![Rob van Bekkum](http://i.imgur.com/BJdEReC.jpg)   	|   	|
-Aidan Maurichio, <br>aidanlboy@gmail.com 	| Rob van Bekkum, <br>rob_van_bekkum@hotmail.com  	|
+Aidan Maurichio, <br>Communication<br>aidanlboy@gmail.com 	| Rob van Bekkum, <br>Lead Programmer<br>rob_van_bekkum@hotmail.com  	|
 
 ### Scrum Roles
 * Product Owner: Joost van Oorschot
