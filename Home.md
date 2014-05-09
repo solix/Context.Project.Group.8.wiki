@@ -29,5 +29,5 @@ A project task is done if the following holds for the task:
 * Documented (the change has been documented)  
 
 ## Pages
-*[Deliverables](https://github.com/solix/Context.Project.Group.8/wiki/Deliverables)  
-*[Gaming-Concepts](https://github.com/solix/Context.Project.Group.8/wiki/Gaming-Concepts)
+* [Deliverables](https://github.com/solix/Context.Project.Group.8/wiki/Deliverables)  
+* [Gaming-Concepts](https://github.com/solix/Context.Project.Group.8/wiki/Gaming-Concepts)
