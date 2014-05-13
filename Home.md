@@ -18,7 +18,7 @@ Aidan Maurichio, <br>Communication<br>aidanlboy@gmail.com 	| Rob van Bekkum, <br
 ## Scrum Meetings
 The project follows the Scrum methodology with one-week iterations, called _Sprints_. For each week the meetings are planned as follows:
 * **Monday 9.00 AM** | Sprint Planning (1 hour)
-* **Wednesday** | Mid-sprint review (5-15 min.)
+* **Thursday** | Mid-sprint review (5-15 min.)
 * **Friday 11.30 AM** | Sprint review and retrospective (1-1.5 hours)
 * Every day of the week a **Daily Scrum** session (5-15 min.)
 
