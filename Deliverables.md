@@ -18,14 +18,14 @@ This is a page that will have a link to all the deliverables for this project an
 
 ## Product Vision
 * [Product Vision Draft](https://github.com/solix/Context.Project.Group.8/blob/master/Sprint/1.GameStorming/Game%20Vision/Final_Report_Document/Game-Vision-Main.pdf) - 08/05/2014
-* Product Vision Final - 15/05/2014  
+* [Product Vision Final](https://github.com/solix/Context.Project.Group.8/blob/master/Sprint/1.GameStorming/Game%20Vision/Final_Report_Document/Product_Vision.pdf) - 15/05/2014  
 
 ## Product Planning
-* Product Planning draft - 15/05/2014
+* [Product Planning draft](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Deliverables/Product%20Planning.pdf) - 15/05/2014
 * Product Planning - 22/05/2014  
 
 ## Emergent Architecture Design
-* Emergent Architecture Design draft 1 - 15/05/2014
+* [Emergent Architecture Design draft 1](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Deliverables/Emergent.Architecture.Design/EmergentArchitectureDesignDraft.pdf) - 15/05/2014
 * Emergent Architecture Design draft 2 - 19/06/2014
 * Emergent Architecture Design - 20/06/2014  
 
