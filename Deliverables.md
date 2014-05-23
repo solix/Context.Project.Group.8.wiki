@@ -4,7 +4,7 @@ This is a page that will have a link to all the deliverables for this project an
 * [Scrum plans week 1](https://github.com/solix/Context.Project.Group.8/blob/master/Sprint/1.GameStorming/Game%20Vision/Final_Report_Document/LSM_1.pdf) - 02/05/2014
 * [Scrum plans week 2](https://github.com/solix/Context.Project.Group.8/blob/master/Sprint/1.GameStorming/Game%20Vision/Final_Report_Document/LSP_2.pdf) - 09/05/2014
 * [Scrum plans week 3](https://github.com/solix/Context.Project.Group.8/blob/master/Sprint/1.GameStorming/Game%20Vision/Final_Report_Document/LSP_3.pdf) - 16/05/2014
-* Scrum plans week 4 - 23/05/2014
+* [Scrum plans week 4](https://github.com/solix/Context.Project.Group.8/blob/master/Sprint/1.GameStorming/Game%20Vision/Final_Report_Document/LSP_4.pdf) - 23/05/2014
 * Scrum plans week 5 - 30/05/2014
 * Scrum plans week 6 - 06/06/2014
 * Scrum plans week 7 - 13/06/2014  
