@@ -22,7 +22,7 @@ This is a page that will have a link to all the deliverables for this project an
 
 ## Product Planning
 * [Product Planning draft] (https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Product%20Planning/Product%20Planning.pdf) (This is not the draft anymore)- 15/05/2014
-* [Product Planning](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Product%20Planning/Product%20Planning.pdf - 22/05/2014  
+* [Product Planning](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Product%20Planning/Product%20Planning.pdf) - 22/05/2014  
 
 ## Emergent Architecture Design
 * [Emergent Architecture Design draft 1](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Emergent%20Architecture/EmergentArchitectureDesignDraft.pdf) - 15/05/2014
