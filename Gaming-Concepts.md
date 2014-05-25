@@ -16,4 +16,4 @@ Everyone starts on an airplane. Things go wrong and they all have to work togeth
 ##Chosen Gaming Concept
 * Taxi Trouble  
 
-A link to a PDF containing all gaming concepts and detailed explanation can be found here: [GameConcepts.pdf](https://github.com/solix/Context.Project.Group.8/blob/master/Sprint/1.GameStorming/Game_Concept/GameConcepts.pdf)
+A link to a PDF containing all gaming concepts and detailed explanation can be found here: [GameConcepts.pdf](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/GameStorming/Game_Concept/GameConcepts.pdf)
