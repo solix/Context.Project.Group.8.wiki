@@ -1,6 +1,6 @@
 # Gameplay Testing Plans
 
-The testing of the gameplay is mainly focussed for getting assurance whether the users' needs are actually met and where improvements with respect to the gameplay (experience) can be made. This gameplay testing will be mainly focussed on the target group as described in the [Product Vision]((https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Product%20Vision/Product_Vision.pdf) document, but we will try to test the gameplay with different groups from different places and background that meet the target group description.
+The testing of the gameplay is mainly focussed for getting assurance whether the users' needs are actually met and where improvements with respect to the gameplay (experience) can be made. This gameplay testing will be mainly focussed on the target group as described in the [Product Vision](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Product%20Vision/Product_Vision.pdf) document, but we will try to test the gameplay with different groups from different places and background that meet the target group description.
 
 ### Game Testing Component Breakdown structure
 
