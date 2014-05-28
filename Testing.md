@@ -2,7 +2,7 @@
 
 This Test planned is designed for assurance that > Taxi Trouble game meets its design specification.
 
-### Game component and Breakdown structure
+### Game Testing Component Breakdown structure
 
 The approach that is chosen for testing is **systematic approach** to examine all part of the game. Following is the breakdown structure that are planned to be tested These parts includes: 
 
