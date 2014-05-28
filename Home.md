@@ -35,3 +35,4 @@ To verify if TaxiTrouble Game is meeting the design specification, unit testing 
 ## Pages
 * [Deliverables](https://github.com/solix/Context.Project.Group.8/wiki/Deliverables)  
 * [Gaming-Concepts](https://github.com/solix/Context.Project.Group.8/wiki/Gaming-Concepts)
+* [Gameplay Testing Plans](https://github.com/solix/Context.Project.Group.8/wiki/Gameplay-Testing-Plans)
