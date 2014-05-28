@@ -1,8 +1,8 @@
 # Gameplay Testing Plans
 
-The testing of the gameplay is mainly focussed for getting assurance whether the users' needs are actually met and where improvements with respect to the gameplay (experience) can be made. This gameplay testing will be mainly focussed on the target group as described in the [Product Vision](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Product%20Vision/Product_Vision.pdf) document, but we will try to test the gameplay with different groups from different places and background that meet the target group description.
+The testing of the gameplay is mainly focussed for getting assurance whether the users' needs are actually met and where improvements with respect to the gameplay (experience) can be made. This gameplay testing will be mainly focussed on the target group as described in the [Product Vision](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Product%20Vision/Product_Vision.pdf) document, but we will try to test the gameplay with different groups from different places and background that meet the target group description. For example when testing the game with children we need to take into account that they are physically, cognitively and emotionally different than adults and that they have a different view of the world (and also we have to take into account people that are for example color blind, and influences of the Hawthorne effect).
 
-## Gameplay Testing sessions ##
+### Gameplay Testing sessions ###
 For the coming weeks we will aim to have about two or three gameplay testing sessions at a location as the [Science Centre](http://sciencecentre.tudelft.nl/) in Delft, but also for all other weeks we will do testing sessions on other locations (e.g. the EWI faculty, etc.) such that we test our game for all players that meet our target group (as described in the Product Vision document).
 The following table gives an overview of the appointments/sessions that are made for gameplay testing and will be updated when the details change:
 
@@ -10,6 +10,9 @@ The following table gives an overview of the appointments/sessions that are made
 |---|---|---|---|---|
 |05/06/2014|11:00-13:00|Science Centre|Young students / Primary school students (visited workshops)|To be confirmed|
 |   |   |   |   |   |
+
+### Gameplay testing approach ###
+The approach to retrieve results from the gameplay testing is to first make contact with users that want to try out our game and let them interact with it. We empirically evaluate how the user is interacting with the system by making the users think aloud (if they want to) and to have a brief interview with the user after the game finished. In this interview we will first need to ask an open question as _"What did you think of the game?"_ and then constrain the other questions to details and also ask about the observations we did.
 
 ### Game Testing Component Breakdown structure
 
