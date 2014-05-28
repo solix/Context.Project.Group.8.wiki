@@ -1,6 +1,6 @@
-# Test Plan
+# Gameplay Testing Plans
 
-This Test planned is designed for assurance that > Taxi Trouble game meets its design specification.
+The testing of the gameplay is mainly focussed for getting assurance whether the users' needs are actually met and where improvements with respect to the gameplay (experience) can be made. This gameplay testing will be mainly focussed on the target group as described in the [Product Vision]((https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Product%20Vision/Product_Vision.pdf) document, but we will try to test the gameplay with different groups from different places and background that meet the target group description.
 
 ### Game Testing Component Breakdown structure
 
@@ -23,5 +23,4 @@ The approach that is chosen for testing is **systematic approach** to examine al
 * the game input controller
 * the ease of use of the button functions
 * the game options (game start/menu selection, hints, game pause, pause menu options) 
-
 
