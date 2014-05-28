@@ -25,6 +25,3 @@ The approach that is chosen for testing is **systematic approach** to examine al
 * the game options (game start/menu selection, hints, game pause, pause menu options) 
 
 
-### Test Scenario's
-
-#### 1
