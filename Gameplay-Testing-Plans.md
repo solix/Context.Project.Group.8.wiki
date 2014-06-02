@@ -8,7 +8,7 @@ The following table gives an overview of the appointments/sessions that are made
 
 |Date|Time|Place|Target group|Confirmed:|
 |---|---|---|---|---|
-|05/06/2014|11:00-13:00|Science Centre|Young students / Primary school students (visited workshops)|To be confirmed|
+|05/06/2014|11:00-13:00|Science Centre|Young students / Primary school students (visited workshops)|**Confirmed**|
 |   |   |   |   |   |
 
 ### Gameplay testing approach ###
