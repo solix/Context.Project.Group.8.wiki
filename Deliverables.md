@@ -12,7 +12,7 @@ This is a page that will have a link to all the deliverables for this project an
 ## Sprint Reflection
 * [Reflection 1](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Sprint%20Reflections/Reflection%20on%20Iteration%20Sprint%203.pdf) - 22/05/2014
 * [Reflection 2](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Sprint%20Reflections/Reflection%20on%20Iteration%20Sprint%204.pdf) - 29/05/2014
-* Reflection 3 - 05/06/2014
+* [Reflection 3](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Sprint%20Reflections/Reflection%20on%20Iteration%20Sprint%205.pdf) - 05/06/2014
 * Reflection 4 - 12/06/2014
 * Reflection 5 - 20/06/2014  
 
