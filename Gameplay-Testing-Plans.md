@@ -28,7 +28,7 @@ The approach that is chosen for testing is **systematic approach** to examine al
 * the condition to advance to the next level (what are the rules?)
 * the event/object triggers
 * the scoring
-* the AI logic (for car bots )
+* the AI logic
 * statistics (in-game like player statistics and high score)
 * title screens
 * SFX (Special effect)
