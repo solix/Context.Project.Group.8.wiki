@@ -6,7 +6,7 @@ This is a page that will have a link to all the deliverables for this project an
 * [Scrum plans week 3](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/LightWeight%20Scrum%20Plans/LSP_3.pdf) - 16/05/2014
 * [Scrum plans week 4](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/LightWeight%20Scrum%20Plans/LSP_4.pdf) - 23/05/2014
 * [Scrum plans week 5] (https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/LightWeight%20Scrum%20Plans/LSP_5.pdf) - 30/05/2014
-* Scrum plans week 6 - 06/06/2014
+* [Scrum plans week 6](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/LightWeight%20Scrum%20Plans/LSP_6.pdf) - 06/06/2014
 * Scrum plans week 7 - 13/06/2014  
 
 ## Sprint Reflection
