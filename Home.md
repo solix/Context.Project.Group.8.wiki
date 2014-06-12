@@ -33,7 +33,7 @@ A project task is done if the following holds for the task:
 * Documented (the change has been documented)  
 
 ## Testing Plan
-To verify if TaxiTrouble Game is meeting the design specification, unit testing and integration testing is planned to test the quality on already existing implementation. The complete [Gameplay Testing Plans](https://github.com/solix/Context.Project.Group.8/wiki/Gameplay-Testing-Plans).
+To verify if the game Taxi Trouble is meeting the design specification, unit testing and integration testing is planned to test the quality on already existing implementation. As well Gameplay testing is performed to investigate aspects among others with respect to the user experience. For more detailed information refer to the complete [Gameplay Testing Plans](https://github.com/solix/Context.Project.Group.8/wiki/Gameplay-Testing-Plans).
 ## Pages
 * [Deliverables](https://github.com/solix/Context.Project.Group.8/wiki/Deliverables)  
 * [Gaming-Concepts](https://github.com/solix/Context.Project.Group.8/wiki/Gaming-Concepts)
