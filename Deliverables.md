@@ -1,7 +1,7 @@
 This is a page that will have a link to all the deliverables for this project and their due date.  
 
 ## Beta version (APK)
-[Download link](https://github.com/solix/Context.Project.Group.8/releases/download/untagged-98abcdc4bf07a652ae29/Taxi-Trouble-android.apk)
+[Download link](https://github.com/solix/Context.Project.Group.8/releases/download/v1.4/Taxi-Trouble-android.apk)
 
 ## Lightweight Scrum Plans
 * [Scrum plans week 1](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/LightWeight%20Scrum%20Plans/LSM_1.pdf) - 02/05/2014
