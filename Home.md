@@ -1,6 +1,9 @@
 ![Taxi Trouble](https://raw.githubusercontent.com/solix/Context.Project.Group.8/multiplayer_merged/Implementation/taxi_trouble/android/assets/sprites/menu-title.png?token=7383241__eyJzY29wZSI6IlJhd0Jsb2I6c29saXgvQ29udGV4dC5Qcm9qZWN0Lkdyb3VwLjgvbXVsdGlwbGF5ZXJfbWVyZ2VkL0ltcGxlbWVudGF0aW9uL3RheGlfdHJvdWJsZS9hbmRyb2lkL2Fzc2V0cy9zcHJpdGVzL21lbnUtdGl0bGUucG5nIiwiZXhwaXJlcyI6MTQwMzIxMzcwM30%3D--f5ba6c69199ca5dbb9e3bcee78dce8ed6417b235)
 _An interactive Computer Game Project by Context Project Computer Games Group 8_
-* [Download the first beta](https://github.com/solix/Context.Project.Group.8/wiki/Deliverables) (from the Deliverables page)
+
+**Download the beta from the deliverables page:**
+
+[![Download](http://i.imgur.com/pjRcB5k.png)](https://github.com/solix/Context.Project.Group.8/wiki/Deliverables)
 
 # Taxi Trouble
 Taxi Trouble is a competitive and cooperative interactive computer game which can be played by multiple teams each consisting of two players. The players of each team work together as taxi driver and navigator which together drive in a big city while avoiding other traffic, picking up customers and getting as much revenue as possible. At the same time each taxi driver is competing against the other taxi drivers to be the one to get the limited available amount of customers at their destinations. As well all taxi drivers can try to steal the customer from their competitors. One of the players of each team is the taxi driver which has only a limited view of the city, while on the other hand the other player of the team is the navigator which has a complete overview of the city and has to send its partner to the right directions. The winning team will be the team which made the most revenue after a short time period when the game ends.
