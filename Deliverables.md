@@ -6,6 +6,7 @@ This is a page that will have a link to all the deliverables for this project an
 
 ## Chi Play Report
 * [Draft](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Report%5BChi%5D/draft/ChiPlay_Draft.pdf)
+
 ## Lightweight Scrum Plans
 * [Scrum plans week 1](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/LightWeight%20Scrum%20Plans/LSM_1.pdf) - 02/05/2014
 * [Scrum plans week 2](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/LightWeight%20Scrum%20Plans/LSP_2.pdf) - 09/05/2014
