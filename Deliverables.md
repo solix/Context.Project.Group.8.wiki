@@ -17,7 +17,7 @@ This is a page that will have a link to all the deliverables for this project an
 * [Reflection 2](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Sprint%20Reflections/Reflection%20on%20Iteration%20Sprint%204.pdf) - 29/05/2014
 * [Reflection 3](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Sprint%20Reflections/Reflection%20on%20Iteration%20Sprint%205.pdf) - 05/06/2014
 * [Reflection 4](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Sprint%20Reflections/Reflection%20on%20Iteration%20Sprint%206.pdf) - 12/06/2014
-* Reflection 5 - 20/06/2014  
+* Reflection 5 - 20/06/2014  (https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Sprint%20Reflections/Reflection%20on%20Iteration%20Sprint%207.pdf) - 20/06/2014
 
 ## Product Vision
 * [Product Vision Draft](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Game%20Vision/Game-Vision-Main.pdf) - 08/05/2014
