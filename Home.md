@@ -1,7 +1,8 @@
 ![Taxi Trouble](https://raw.githubusercontent.com/solix/Context.Project.Group.8/master/Implementation/taxi_trouble/android/assets/sprites/menu-title.png?token=7383241__eyJzY29wZSI6IlJhd0Jsb2I6c29saXgvQ29udGV4dC5Qcm9qZWN0Lkdyb3VwLjgvbWFzdGVyL0ltcGxlbWVudGF0aW9uL3RheGlfdHJvdWJsZS9hbmRyb2lkL2Fzc2V0cy9zcHJpdGVzL21lbnUtdGl0bGUucG5nIiwiZXhwaXJlcyI6MTQwMzkwMzc4Mn0%3D--828a3e58d836c19d42804c9d23065dd8e95852e8)
 _An interactive Computer Game Project by Context Project Computer Games Group 8_
 
-[![Playstore](http://i.imgur.com/wpjz30s.png)](https://play.google.com/apps/publish/?dev_acc=03693022110176259256#MarketListingPlace:p=com.tudelftcontext.taxitrouble) _(Available soon)_
+[![Playstore](http://i.imgur.com/wpjz30s.png)](https://play.google.com/apps/publish/?dev_acc=03693022110176259256#MarketListingPlace:p=com.tudelftcontext.taxitrouble) 
+[![APK](http://i.imgur.com/uTy3WnY.png)](https://github.com/solix/Context.Project.Group.8/releases/download/v1.5/Taxi-Trouble-android.apk)
 
 **Download the beta from the deliverables page:**
 [Beta version](https://github.com/solix/Context.Project.Group.8/wiki/Deliverables)
