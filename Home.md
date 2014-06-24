@@ -1,20 +1,19 @@
-![Taxi Trouble](https://raw.githubusercontent.com/solix/Context.Project.Group.8/master/Implementation/taxi_trouble/android/assets/sprites/menu-title.png?token=7383241__eyJzY29wZSI6IlJhd0Jsb2I6c29saXgvQ29udGV4dC5Qcm9qZWN0Lkdyb3VwLjgvbWFzdGVyL0ltcGxlbWVudGF0aW9uL3RheGlfdHJvdWJsZS9hbmRyb2lkL2Fzc2V0cy9zcHJpdGVzL21lbnUtdGl0bGUucG5nIiwiZXhwaXJlcyI6MTQwMzkwMzc4Mn0%3D--828a3e58d836c19d42804c9d23065dd8e95852e8)
+![Taxi Trouble](https://raw.githubusercontent.com/solix/Context.Project.Group.8/master/Implementation/taxi_trouble/android/assets/sprites/menu-title.png?token=7383241__eyJzY29wZSI6IlJhd0Jsb2I6c29saXgvQ29udGV4dC5Qcm9qZWN0Lkdyb3VwLjgvbWFzdGVyL0ltcGxlbWVudGF0aW9uL3RheGlfdHJvdWJsZS9hbmRyb2lkL2Fzc2V0cy9zcHJpdGVzL21lbnUtdGl0bGUucG5nIiwiZXhwaXJlcyI6MTQwMzkwMzc4Mn0%3D--828a3e58d836c19d42804c9d23065dd8e95852e8 "Taxi Trouble Logo")
 _An interactive Computer Game Project by Context Project Computer Games Group 8_
 
-[![Playstore](http://i.imgur.com/wpjz30s.png)](https://play.google.com/store/apps/details?id=com.tudelftcontext.taxitrouble) 
-[![APK](http://i.imgur.com/uTy3WnY.png)](https://github.com/solix/Context.Project.Group.8/releases/download/v1.5/Taxi-Trouble-android.apk)
+[![Playstore](http://i.imgur.com/wpjz30s.png)](https://play.google.com/store/apps/details?id=com.tudelftcontext.taxitrouble "Get Taxi Trouble on Google Play!")&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![APK](http://i.imgur.com/uTy3WnY.png)](https://github.com/solix/Context.Project.Group.8/releases/download/v1.5/Taxi-Trouble-android.apk "Download the APK.")
 
 # Taxi Trouble
 Taxi Trouble is a competitive and cooperative interactive computer game which can be played by multiple teams each consisting of two players. The players of each team work together as taxi driver and navigator which together drive in a big city while avoiding other traffic, picking up customers and getting as much revenue as possible. At the same time each taxi driver is competing against the other taxi drivers to be the one to get the limited available amount of customers at their destinations. As well all taxi drivers can try to steal the customer from their competitors. One of the players of each team is the taxi driver which has only a limited view of the city, while on the other hand the other player of the team is the navigator which has a complete overview of the city and has to send its partner to the right directions. The winning team will be the team which made the most revenue after a short time period when the game ends.
 
-![Screens](http://i.imgur.com/EYt3ESp.png)
+![Screens](http://i.imgur.com/EYt3ESp.png "Taxi Trouble: in-game screenshots")
 
 ## Team Members
-| ![Joost van Oorschot](http://i.imgur.com/4XTTEes.jpg)  	| ![Thijs Brands](http://i.imgur.com/Y8E9wAo.jpg)  	| ![Soheil Jahanshahi](http://i.imgur.com/ZljfZ0L.jpg)  	|
+| ![Joost van Oorschot](http://i.imgur.com/4XTTEes.jpg "Joost van Oorschot")  	| ![Thijs Brands](http://i.imgur.com/Y8E9wAo.jpg "Thijs Brands")  	| ![Soheil Jahanshahi](http://i.imgur.com/ZljfZ0L.jpg "Soheil Jahanshahi")  	|
 |:--------:	|:--------:	|:---:	|
 | Joost van Oorschot, <br>Lead Artist/QA Tester <br>jjevanoorschot@gmail.com 	| Thijs Brands, <br>Lead Designer <br>theis@live.nl 	| Soheil Jahanshahi, <br>SFX/Audio Designer <br>soheil.jahanshahi@gmail.com  	|
 ||||
-| ![Aidan Maurichio](http://i.imgur.com/l1JMPiU.jpg)  	        | ![Rob van Bekkum](http://i.imgur.com/BJdEReC.jpg)   	|   	|
+| ![Aidan Maurichio](http://i.imgur.com/l1JMPiU.jpg "Aidan Maurichio")  	        | ![Rob van Bekkum](http://i.imgur.com/BJdEReC.jpg "Rob van Bekkum")   	|   	|
 Aidan Maurichio, <br>Communication<br>aidanlboy@gmail.com 	| Rob van Bekkum, <br>Lead Programmer<br>rob_van_bekkum@hotmail.com  	|
 
 ### Scrum Roles
