@@ -32,7 +32,7 @@ This is a page that will have a link to all the deliverables for this project an
 * [Draft script of video](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Deliverables/Video-Script.pdf?raw=true)
 * [Draft Report](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Report%5BChi%5D/draft/ChiPlay_Draft.pdf)
 * [(Pre)final Report](https://github.com/solix/Context.Project.Group.8/raw/e8647cd5bcc4eebb27b766de7c2f13cb17c09125/Documentation/Report%5BChi%5D/(pre)final/ChiPlay_Final_New.pdf)
-* Chi Play Final Report
+* [Chi Play Final Report](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Report%5BChi%5D/Chi-Play-Paper.pdf)
 
 ## Emergent Architecture Design
 * [Emergent Architecture Design draft 1](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Emergent%20Architecture/EmergentArchitectureDesignDraft.pdf) - 15/05/2014
