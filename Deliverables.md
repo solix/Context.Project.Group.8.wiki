@@ -37,9 +37,9 @@ This is a page that will have a link to all the deliverables for this project an
 ## Emergent Architecture Design
 * [Emergent Architecture Design draft 1](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Emergent%20Architecture/EmergentArchitectureDesignDraft.pdf) - 15/05/2014
 * [Emergent Architecture Design draft 2](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Emergent%20Architecture/EmergentArchitectureDesignDraft.pdf) - 20/06/2014
-* Emergent Architecture Design - 26/06/2014  
+* [Emergent Architecture Design](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Emergent%20Architecture/EmergentArchitectureDesignFinal.pdf) - 26/06/2014  
 
 ## Final Report
 * [Final Report draft](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Final%20Report/Draft%5BFinal%20Report%5D/Draft%5BFinalReport%5D.pdf) - 20/06/2014
-* Final Report - 26/06/2014
+* [Final Report](https://github.com/solix/Context.Project.Group.8/blob/master/Documentation/Final%20Report/FinalReport.pdf) - 26/06/2014
 
