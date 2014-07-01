@@ -1,4 +1,4 @@
-![Taxi Trouble](https://raw.githubusercontent.com/solix/Context.Project.Group.8/master/Implementation/taxi_trouble/android/assets/sprites/menu-title.png?token=7383241__eyJzY29wZSI6IlJhd0Jsb2I6c29saXgvQ29udGV4dC5Qcm9qZWN0Lkdyb3VwLjgvbWFzdGVyL0ltcGxlbWVudGF0aW9uL3RheGlfdHJvdWJsZS9hbmRyb2lkL2Fzc2V0cy9zcHJpdGVzL21lbnUtdGl0bGUucG5nIiwiZXhwaXJlcyI6MTQwMzkwMzc4Mn0%3D--828a3e58d836c19d42804c9d23065dd8e95852e8 "Taxi Trouble Logo")
+![Taxi Trouble](http://i.imgur.com/n7dwOZ2.png "Taxi Trouble Logo")
 _An interactive Computer Game Project by Context Project Computer Games Group 8_
 
 [![Playstore](http://i.imgur.com/wpjz30s.png)](https://play.google.com/store/apps/details?id=com.tudelftcontext.taxitrouble "Get Taxi Trouble on Google Play!")&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![APK](http://i.imgur.com/uTy3WnY.png)](https://github.com/solix/Context.Project.Group.8/releases/download/v1.5/Taxi-Trouble-android.apk "Download the APK.")
