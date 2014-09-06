@@ -9,4 +9,4 @@ The following tutorial explains the basics of the game Taxi Trouble. It explains
 ![Tut 5 - Power-ups](http://i.imgur.com/fOdVS6R.jpg)
 ![Tut 6 - Navigator controls](http://i.imgur.com/w9nFHrS.jpg)
 ![Tut 7 - Activating power-ups](http://i.imgur.com/TR3YNLV.jpg)
-![Tut 8 - How to Win]()
+![Tut 8 - How to Win (Extra)](http://i.imgur.com/blxgItL.png)
