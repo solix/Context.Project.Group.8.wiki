@@ -11,10 +11,10 @@ Taxi Trouble is a competitive and cooperative interactive computer game which ca
 ## Team Members
 | ![Joost van Oorschot](http://i.imgur.com/4XTTEes.jpg "Joost van Oorschot")  	| ![Thijs Brands](http://i.imgur.com/Y8E9wAo.jpg "Thijs Brands")  	| ![Soheil Jahanshahi](http://i.imgur.com/ZljfZ0L.jpg "Soheil Jahanshahi")  	|
 |:--------:	|:--------:	|:---:	|
-| Joost van Oorschot, <br>Lead Artist/QA Tester <br>jjevanoorschot@gmail.com 	| Thijs Brands, <br>Lead Designer <br>theis@live.nl 	| Soheil Jahanshahi, <br>SFX/Audio Designer <br>soheil.jahanshahi@gmail.com  	|
+| Joost van Oorschot, <br>Lead Artist/QA Tester <br> 	| Thijs Brands, <br>Lead Designer <br> 	| Soheil Jahanshahi, <br>SFX/Audio Designer <br>  	|
 ||||
 | ![Aidan Maurichio](http://i.imgur.com/l1JMPiU.jpg "Aidan Maurichio")  	        | ![Rob van Bekkum](http://i.imgur.com/BJdEReC.jpg "Rob van Bekkum")   	|   	|
-Aidan Maurichio, <br>Communication<br>aidanlboy@gmail.com 	| Rob van Bekkum, <br>Lead Programmer<br>rob_van_bekkum@hotmail.com  	|
+Aidan Maurichio, <br>Communication<br> 	| Rob van Bekkum, <br>Lead Programmer<br>  	|
 
 ### Scrum Roles
 * Product Owner: Joost van Oorschot
